@@ -1,0 +1,20 @@
+# CalcNotes
+
+Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Positionen, Zwischensummen und Vorlagen – vom Taschenrechner bis zum Angebot, gespeichert in OneDrive.
+
+**➜ Website / Quick Guide / Anleitung: https://dressler-apps.github.io/CalcNotes/**
+
+## Download
+
+- [CalcNotes-Mac.dmg](https://github.com/dressler-apps/CalcNotes/releases/latest/download/CalcNotes-Mac.dmg) – Mac mit Apple-Chip
+- [CalcNotes-Windows-Setup.exe](https://github.com/dressler-apps/CalcNotes/releases/latest/download/CalcNotes-Windows-Setup.exe) – Windows 10/11
+- [CalcNotes-Windows-Portable.exe](https://github.com/dressler-apps/CalcNotes/releases/latest/download/CalcNotes-Windows-Portable.exe) – ohne Installation
+
+## Support
+
+[Frage stellen](https://github.com/dressler-apps/CalcNotes/discussions/new?category=q-a) · [Fehler melden](https://github.com/dressler-apps/CalcNotes/issues/new?template=1-bug.yml) · [Wunsch äußern](https://github.com/dressler-apps/CalcNotes/issues/new?template=2-feature.yml)
+
+---
+Kostenlos nutzbar, unveränderte und kostenlose Weitergabe erlaubt, ohne Gewähr: [LIZENZ.txt](LIZENZ.txt)
+
+Lizenzen der mitgelieferten Fremdbestandteile: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt), Chromium: `LICENSES.chromium.html` bei jedem Release.

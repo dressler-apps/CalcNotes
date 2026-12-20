@@ -1,0 +1,36 @@
+CalcNotes – Lizenz
+
+Copyright (c) 2026 dressler-apps. Alle Rechte vorbehalten.
+https://dressler-apps.github.io/CalcNotes/
+
+CalcNotes wird kostenlos zur Verfügung gestellt.
+
+Erlaubt ist:
+  - die Nutzung, privat wie beruflich, auf beliebig vielen eigenen Rechnern;
+  - die Weitergabe an andere, sofern sie kostenlos und unverändert erfolgt
+    (vollständiges Programmpaket einschließlich dieser Datei).
+
+Nicht erlaubt ist:
+  - CalcNotes zu verkaufen, zu vermieten oder gegen Entgelt weiterzugeben;
+  - das Programm zu verändern, zu dekompilieren oder zurückzuentwickeln, soweit
+    das Gesetz oder die Lizenzen der Fremdbestandteile dies nicht gestatten.
+
+Haftung
+CalcNotes wird unentgeltlich überlassen. Gehaftet wird nur für Vorsatz und grobe
+Fahrlässigkeit, nach dem Produkthaftungsgesetz sowie bei Verletzung von Leben,
+Körper oder Gesundheit. Eine darüber hinausgehende Gewährleistung oder Haftung,
+insbesondere für Datenverlust oder Rechenergebnisse, besteht nicht. Bitte wichtige
+Ergebnisse selbst prüfen.
+
+Datenschutz
+CalcNotes arbeitet lokal auf Deinem Rechner und hat kein Konto und keine Statistik.
+Einzige Ausnahme: Für die Währungsumrechnung werden – abschaltbar in den
+Einstellungen – Wechselkurse von der gewählten Quelle abgerufen (Europäische
+Zentralbank, ExchangeRate-API oder Currency-API). Inhalte Deiner Kalkulationen
+werden dabei nicht übertragen.
+
+Software anderer Hersteller
+CalcNotes enthält Bestandteile anderer Hersteller (u. a. Electron, Chromium,
+Node.js, FFmpeg, decimal.js). Sie stehen unter ihren eigenen Lizenzen, deren Texte
+in THIRD-PARTY-LICENSES.txt und LICENSES.chromium.html stehen. Diese Lizenzen
+gehen für die jeweiligen Bestandteile den Regelungen oben vor.
