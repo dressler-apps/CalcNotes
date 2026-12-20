@@ -2,7 +2,7 @@
 
 Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Positionen, Zwischensummen und Vorlagen – vom Taschenrechner bis zum Angebot, gespeichert in OneDrive.
 
-## Download – Version 0.14.0 vom 20.12.2026
+## Download – Version 0.15.0 vom 20.12.2026
 
 | System | Datei |
 | --- | --- |
@@ -14,12 +14,11 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 
 **➜ Website / Quick Guide / Anleitung: https://dressler-apps.github.io/CalcNotes/**
 
-## Neu in 0.14.0
+## Neu in 0.15.0
 
-- Mehrere Zeilen markieren: ⇧-Klick für einen Bereich, ⌘-Klick (Windows: Strg) für einzelne, ⇧↑ / ⇧↓ mit der Tastatur, ⌘A für alle
-- Fett, Kursiv, Unterstreichen, Durchstreichen, Farben, Schrift, Größe, Ausrichtung, Einheit und Optional wirken auf alle markierten Zeilen
-- Markierte Zeilen gemeinsam löschen, duplizieren, kopieren, ausschneiden und verschieben
-- Rechtsklick auf eine Zeile öffnet ein Menü mit allen Befehlen
+- Neuer Standard-Rechenmodus: „🧮 Rechner“ oben links
+- Smartphone: startet im Rechner, große Tasten unter dem Blatt, oben zwischen Rechner, Liste und Blatt wechseln
+- „Leeren“ für jede Kalkulation: alles oder nur die Zahlen, rückgängig mit ⌘Z bzw. ↶
 
 [Alle Versionen](https://github.com/dressler-apps/CalcNotes/releases)
 
