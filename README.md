@@ -12,6 +12,8 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 
 ![Der Rechenstreifen](docs/img/teaser-4.png)
 
+**➜ Im Browser und am Smartphone: https://calcnotes.apps-suite.de/**
+
 ## Download
 
 - [CalcNotes-Mac.dmg](https://github.com/dressler-apps/CalcNotes/releases/latest/download/CalcNotes-Mac.dmg) – Mac mit Apple-Chip
