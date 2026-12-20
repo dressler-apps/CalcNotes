@@ -4,6 +4,14 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 
 **➜ Website / Quick Guide / Anleitung: https://dressler-apps.github.io/CalcNotes/**
 
+![Kalkulieren mit Klartext](docs/img/teaser-1.png)
+
+![Angebote in Minuten](docs/img/teaser-2.png)
+
+![Einfach hinschreiben](docs/img/teaser-3.png)
+
+![Der Rechenstreifen](docs/img/teaser-4.png)
+
 ## Download
 
 - [CalcNotes-Mac.dmg](https://github.com/dressler-apps/CalcNotes/releases/latest/download/CalcNotes-Mac.dmg) – Mac mit Apple-Chip
