@@ -4,7 +4,7 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 
 **🔄 Sync:** Mit OneDrive oder Dropbox anmelden, und Deine Kalkulationen sind auf Computer, Smartphone und Tablet. Die Anmeldung ist freiwillig.
 
-## Download – Version 0.16.1 vom 20.12.2026
+## Download – Version 1.0.0 vom 20.12.2026
 
 | System | Datei |
 | --- | --- |
@@ -16,10 +16,14 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 
 **➜ Website / Quick Guide / Anleitung: https://dressler-apps.github.io/CalcNotes/**
 
-## Neu in 0.16.1
+## Neu in 1.0.0
 
-- Sync besser erklärt: Mit OneDrive oder Dropbox hast Du Deine Daten auf allen Geräten – auf dem Startbildschirm, in der Hilfe und auf der Website
-- Startbildschirm: „Wozu anmelden?“ erklärt Datensicherung und Zugriffsrechte
+- Neu: **Teilen & Drucken** mit Vorschau – eine A4- oder Letter-Seite so, wie sie gedruckt wird, mit Hoch- oder Querformat, Seitenzahlen und „Erstellt am“-Zeile; Farben, optionale Positionen und Seitenzahlen sind abschaltbar
+- Neu: **Word-Datei (.docx)** mit allen Formaten: Farben, Schrift, Fett, Kursiv, Durchgestrichen, Überschriften, Spaltenbreiten, Seitenzahlen
+- Neu: **Excel-Datei (.xlsx)** nur mit der Kalkulation: Zahlen als Zahlen, Menge × Einzelpreis, Zwischensummen, MwSt. und Gesamtsumme als echte Formeln
+- Neu: **Formatiert kopieren** für Word und E-Mail (HTML mit Farben und Tabelle), Text kopieren für den Chat
+- PDF und Druck kommen aus derselben Seite wie die Vorschau; am Smartphone öffnet sich beim Word-, Excel- und CSV-Export das Teilen-Menü
+- Mac und Windows: ⌘P bzw. Strg+P öffnet „Teilen und Drucken“, Dateien speichert ein Dialog
 
 [Alle Versionen](https://github.com/dressler-apps/CalcNotes/releases)
 
@@ -32,6 +36,8 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 ![Einfach hinschreiben](docs/img/teaser-3.png)
 
 ![Der Rechenstreifen](docs/img/teaser-4.png)
+
+![Teilen und Drucken](docs/img/teaser-5.png)
 
 ## Support
 
