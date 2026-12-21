@@ -6,7 +6,7 @@ body:
     attributes: { value: "Bitte keine privaten Daten oder echten Kalkulationen mitschicken – alles hier ist öffentlich lesbar." }
   - type: input
     id: version
-    attributes: { label: "CalcNotes-Version", placeholder: "1.0.1" }
+    attributes: { label: "CalcNotes-Version", placeholder: "1.1.0" }
     validations: { required: true }
   - type: input
     id: system
