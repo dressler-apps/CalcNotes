@@ -4,7 +4,7 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 
 **🔄 Sync:** Mit OneDrive oder Dropbox anmelden, und Deine Kalkulationen sind auf Computer, Smartphone und Tablet. Die Anmeldung ist freiwillig.
 
-## Download – Version 1.18 vom 29.12.2026
+## Download – Version 1.19 vom 29.12.2026
 
 | System | Datei |
 | --- | --- |
@@ -16,9 +16,13 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 
 **➜ Website / Quick Guide / Anleitung: https://dressler-apps.github.io/CalcNotes/**
 
-## Neu in 1.18
+## Neu in 1.19
 
-- Ein abgelehntes Update wird nicht erneut angeboten; installieren lässt es sich jederzeit über „Nach Updates suchen“
+- Maße werden jetzt umgerechnet: `2 m + 30 cm` = 2,30 m, `85 × 190 cm` = 1,62 m², `500 g × 12 €/kg` = 6,00 €
+- Versteht Alltagssätze: Skonto/Rabatt auf, inkl./zzgl. MwSt, „45 von 60 in %“, Promille, Brüche, Wurzel, Hochzahlen, Uhrzeiten von–bis
+- Smartphone: eigene Tastenreihe für Einheiten
+- Sucht auch im laufenden Betrieb nach Updates, nicht nur beim Start
+- Hilfe, „Was ist neu“ und Einstellungen beginnen oben und haben dort ein ✕, das beim Rollen stehen bleibt; ein Klick daneben oder Esc schließt ebenfalls
 
 [Alle Versionen](https://github.com/dressler-apps/CalcNotes/releases)
 
