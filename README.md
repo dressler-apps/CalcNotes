@@ -4,7 +4,7 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 
 **🔄 Sync:** Mit OneDrive oder Dropbox anmelden, und Deine Kalkulationen sind auf Computer, Smartphone und Tablet. Die Anmeldung ist freiwillig.
 
-## Download – Version 1.13 vom 25.12.2026
+## Download – Version 1.16 vom 29.12.2026
 
 | System | Datei |
 | --- | --- |
@@ -16,9 +16,10 @@ Programm für Mac und Windows zum Kalkulieren: Rechnungen mit beschrifteten Posi
 
 **➜ Website / Quick Guide / Anleitung: https://dressler-apps.github.io/CalcNotes/**
 
-## Neu in 1.13
+## Neu in 1.16
 
-- WebApp: beim Laden nur noch ein kleines Kästchen „lädt …“ in der Mitte; ohne Netz steht dort rot „offline“
+- Neu: CalcNotes prüft bei jedem Start, ob es eine neue Version gibt, und installiert sie auf Wunsch selbst (Mac und Windows)
+- Neu: Support → Nach Updates suchen
 
 [Alle Versionen](https://github.com/dressler-apps/CalcNotes/releases)
 
